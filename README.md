@@ -19,13 +19,13 @@ Daily **cyber security news**, **scam alerts**, **online safety guides**, ethica
 | Date | Post |
 | --- | --- |
 | 2026-12-31 | [AI company Anthropic says it foiled attempts to abuse Claude for hacking](posts/2026-12-31-anthropic-foils-hack-attempts.md) |
-| 2026-12-31 | [WhatsApp fake login code scam alert](posts/2026-12-31-whatsapp-fake-code-alert.md) |
-| 2026-12-31 | [Free tools to check if your email or password was leaked](posts/2026-12-31-check-email-password-leaked.md) |
-| 2026-12-31 | [How to spot a phishing message in 10 seconds](posts/2026-12-31-spot-phishing-message.md) |
-| 2026-12-30 | [Quiz and login-code scams](posts/2026-12-30-quiz-login-code-scam.md) |
-| 2026-12-30 | [How to make a strong password](posts/2026-12-30-strong-password-guide.md) |
-| 2026-12-30 | [State Bank of Pakistan warning](posts/2026-12-30-sbp-warning.md) |
-| 2026-12-29 | [Two-step verification guide](posts/2026-12-29-two-step-verification-guide.md) |
+| 2026-12-31 | [Fake investment scams: online safety guide](posts/2026-12-31-education-fake-investment.md) |
+| 2026-12-31 | [Fake bank officer scam alert](posts/2026-12-31-scam-fake-bank-officer.md) |
+| 2026-12-31 | [Zoho customer data breach: cyber security news](posts/2026-12-31-zoho-customer-data-breach.md) |
+| 2026-12-30 | [How to make a strong password: online safety guide](posts/2026-12-30-education-strong-password.md) |
+| 2026-12-30 | [Two-step login verification guide](posts/2026-12-30-education-two-step-login.md) |
+| 2026-12-30 | [Quiz and login-code scam alert](posts/2026-12-30-quiz-login-code.md) |
+| 2026-12-30 | ["Hi Mum, new number" scam alert](posts/2026-12-30-scam-hi-mum-new-number.md) |
 
 Browse the [complete index of all cyber security news, scam alerts and online safety posts](posts/README.md).
 
@@ -39,25 +39,25 @@ Browse the [complete index of all cyber security news, scam alerts and online sa
 
 ## Cyber security and online safety FAQ
 
-### How do I spot a phishing message?
+### How do I spot a scam or phishing message?
 
-Check the sender, look for urgency or threats, and never enter a password or code from a link in a message. Read: [How to spot a phishing message in 10 seconds](posts/2026-12-31-spot-phishing-message.md).
+Check the sender, look for urgency or threats, and never enter a password or code from a link in a message. Read: [Fake bank officer scam alert](posts/2026-12-31-scam-fake-bank-officer.md) and ["Hi Mum, new number" scam alert](posts/2026-12-30-scam-hi-mum-new-number.md).
 
-### Someone asked for my WhatsApp login code. What should I do?
+### Someone asked for my login code. What should I do?
 
-Never share it — a real support team will not ask for your code. Read: [WhatsApp fake login code scam alert](posts/2026-12-31-whatsapp-fake-code-alert.md) and [WhatsApp fake code alert](posts/2026-12-29-whatsapp-fake-code.md).
-
-### How can I check if my email or password was leaked?
-
-Use a trusted breach-checking tool and change any reused password immediately. Read: [Free tools to check if your email or password was leaked](posts/2026-12-31-check-email-password-leaked.md).
+Never share it — a real support team will not ask for your code. Read: [Quiz and login-code scam alert](posts/2026-12-30-quiz-login-code.md).
 
 ### How do I make a strong password and protect my accounts?
 
-Use a long, unique password for every account and turn on two-step verification. Read: [How to make a strong password](posts/2026-12-30-strong-password-guide.md) and [Two-step verification guide](posts/2026-12-29-two-step-verification-guide.md).
+Use a long, unique password for every account and turn on two-step verification. Read: [How to make a strong password](posts/2026-12-30-education-strong-password.md) and [Two-step login verification guide](posts/2026-12-30-education-two-step-login.md).
 
-### What free security tools and antivirus options can I use?
+### Can a recovery expert get my account back for a fee?
 
-Start with reputable free tools and keep them updated. Read: [Free antivirus tools](posts/2026-12-29-free-antivirus-tools.md).
+No. Anyone asking for payment to "recover" your account is a scammer. Read: [Fake account recovery expert scam alert](posts/2026-12-29-education-fake-recovery-expert.md).
+
+### How do I avoid fake investment scams?
+
+Be suspicious of guaranteed profits and pressure to invest quickly. Read: [Fake investment scams: online safety guide](posts/2026-12-31-education-fake-investment.md).
 
 ## Questions and scam reports
 

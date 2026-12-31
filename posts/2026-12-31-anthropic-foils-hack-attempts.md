@@ -9,3 +9,11 @@ Source: Reuters https://www.reuters.com/business/media-telecom/anthropic-saw-uns
 Safety tip: Turn on two-step login on every account — a stolen password alone should never be enough.
 
 Photo: Wikimedia Commons (Anthropic HQ, file photo)
+
+
+## Related cyber security news and online safety guides
+
+- [All cyber security news, scam alerts and online safety posts](README.md)
+- [Two-step login verification guide](2026-12-30-education-two-step-login.md)
+- [How to make a strong password](2026-12-30-education-strong-password.md)
+- [Fake bank officer scam alert](2026-12-31-scam-fake-bank-officer.md)

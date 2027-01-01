@@ -5,3 +5,13 @@ Source: Reuters https://www.reuters.com/legal/government/virginia-governor-decla
 Safety tip: Keep software updated, use strong unique passwords + 2FA.
 
 Photo: Varmin / Wikimedia Commons (Virginia State Capitol, file photo)
+
+## Follow BackInSafe
+
+- Facebook: https://www.facebook.com/profile.php?id=61598381571855
+- Instagram: https://www.instagram.com/backinsafe/
+- Threads: https://www.threads.com/@backinsafe
+- X: https://x.com/backinsafe
+- Pinterest: https://www.pinterest.com/backinsafe/
+- Reddit: https://www.reddit.com/user/backinsafe/
+- YouTube: https://www.youtube.com/@BackInSafe
